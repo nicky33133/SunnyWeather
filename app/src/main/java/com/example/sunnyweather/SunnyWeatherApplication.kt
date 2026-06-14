@@ -9,6 +9,7 @@ class SunnyWeatherApplication: Application() {
         @SuppressLint("StaticFieldLeak") //忽略泄露的警告
         lateinit var context: Context      //全局Context
         const val TOKEN="ehjFFJYW9sVTiBgW" //彩云天气令牌值
+
     }
 
     override fun onCreate() {

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/weatherLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:scrollbars="none"
+    android:overScrollMode="never"
+    android:visibility="invisible">
+
+<!--天气界面上每个部分的布局文件都编写好了，接下来的工作就是将它们引入activity_weather.xml中，-->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <include layout="@layout/now"/>
+
+        <include layout="@layout/forecast"/>
+
+<!--        <include layout="@layout/life_index"/>-->
+
+        <include
+            android:id="@+id/MaterialCardView"
+            layout="@layout/life_index" />
+
+    </LinearLayout>
+
+
+</ScrollView>

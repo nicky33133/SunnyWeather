@@ -12,3 +12,5 @@ data class Place(
 )
 
 data class Location(val lng: String, val lat: String)
+
+//lng,lat经纬度

@@ -9,6 +9,10 @@ android {
         version = release(36)
     }
 
+    buildFeatures {
+        viewBinding = true
+    }
+
     defaultConfig {
         applicationId = "com.example.sunnyweather"
         minSdk = 24
@@ -48,6 +52,13 @@ dependencies {
     //livedata
     implementation("androidx.lifecycle:lifecycle-livedata-ktx:2.2.0")
     implementation("androidx.lifecycle:lifecycle-extensions:2.2.0")
+    //recyclerView
+    implementation("androidx.recyclerview:recyclerview:1.4.0")
+    //cardCornerRadius
+    implementation("androidx.cardview:cardview:1.0.0")
+
+    //日志打印器
+    implementation("com.squareup.okhttp3:logging-interceptor:4.12.0")
 
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.appcompat)
