@@ -60,6 +60,9 @@ dependencies {
     //日志打印器
     implementation("com.squareup.okhttp3:logging-interceptor:4.12.0")
 
+    //SwipeRefreshLayout控件
+    implementation("androidx.swiperefreshlayout:swiperefreshlayout:1.0.0")
+
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.appcompat)
     implementation(libs.material)
